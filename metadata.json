@@ -1,0 +1,6 @@
+{
+  "name": "مترجم الفيديوهات AI",
+  "description": "تطبيق ترجمة ودبلجة الفيديوهات بالذكاء الاصطناعي لأكثر من 20 لغة و5 أصوات احترافية - صنع بواسطة محمد سعد عبد الواحد",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
